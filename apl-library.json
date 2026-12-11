@@ -1,0 +1,20 @@
+{
+  "name": "lion_pytorch",
+  "package": "lion-pytorch",
+  "version": "1.0.0",
+  "title": "مكتبة lion_pytorch للغة APL",
+  "description": "مكتبة lion_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة lion_pytorch.",
+  "entry": "lion_pytorch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lion-pytorch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lion_pytorch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lion_pytorch"
+}
